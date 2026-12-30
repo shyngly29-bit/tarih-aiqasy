@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Тарих айқасы</title>
+<meta name="description" content="Қазақстан тарихы бойынша файтинг: дұрыс жауап — соққы.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Tektur:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<main id="app" data-screen="menu">
+  <section id="arena">
+    <canvas id="cv" aria-hidden="true"></canvas>
+    <div id="hud" hidden>
+      <div class="side l"><div class="bar"><i class="lag"></i><i class="hp"></i><b></b></div><div class="nm"></div><div class="en"></div></div>
+      <div id="mid"></div>
+      <div class="side r"><div class="bar"><i class="lag"></i><i class="hp"></i><b></b></div><div class="nm"></div><div class="en"></div></div>
+    </div>
+    <h1 id="title"></h1>
+    <div id="shout" aria-hidden="true"></div>
+    <div id="intent" hidden></div>
+    <div id="qr" hidden></div>
+    <div id="tools"><button id="bQr" hidden>QR</button><button id="bExit" hidden></button><button id="bLang"></button><button id="bSnd"></button></div>
+  </section>
+  <section id="panel" aria-live="polite"></section>
+</main>
+<script src="questions.js"></script><script src="atlas.js"></script><script src="qr.js"></script><script src="net.js"></script><script src="sounds.js"></script><script src="game.js"></script>
+</body></html>
